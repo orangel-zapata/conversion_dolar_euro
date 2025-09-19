@@ -1,0 +1,25 @@
+# Difinir el valor actual de dolar y euro a pesos argentinos
+
+tipo_cambio_eur_arg = 1734.47 #habria que traer este dato dinamicamente
+tipo_cambio_usd_arg = 1474.73 #habria que traer este dato dinamicamente  
+
+# Solciitar al usuario tipo de conversion EUR o USD
+
+while True:
+    tipo_de_conversion = input('Favor indicar el tipo de conversion a aplicar, indicar EUR o USD:')
+    if tipo_de_conversion in ("EUR","USD"):
+        break
+    else:
+        print('El tipo de conversion no es permitido')
+
+
+# Solicitar el monto a convertir
+monto_a_convertir = float(input('Indique el monto a convertir: '))
+
+# Hacer la conversion con el monton y tipo indicado
+  
+resultado = tipo_cambio_eur_arg * monto_a_convertir if tipo_de_conversion == "EUR" else tipo_cambio_usd_arg * monto_a_convertir
+
+# Generar resultado de la conversion a pesos
+
+print("El resultado de la conversion de ",monto_a_convertir," ",tipo_de_conversion, " a pesos es de ",resultado)

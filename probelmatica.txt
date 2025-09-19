@@ -1,0 +1,37 @@
+----------------------------------------------
+Problematica:
+
+Generar un sistema que permita calcular la conversion de dolar y euro a pesos 
+
+-----------------------------------------------
+Algoritmo: 
+
+0.- Difinir el valor actual de dolar y euro a pesos argentinos
+1.- Solciitar el tipo de conversion (Euro / Dolar)
+2.- Solicitar el monto a convertir
+3.- Hacer la conversion con el monton y tipo indicado
+4.- Generar resultado de la conversion a pesos
+
+------------------------------------------------------
+Seudocodigo:
+
+# Difinir el valor actual de dolar y euro a pesos argentinos
+Incio del Programa
+    deifinir tipo_cambio_eur_arg = 1734.47
+    definiri tipo_cambio_usd_arg = 1474.73
+
+# Solciitar al usuario tipo de conversion EUR o USD
+    setear variable tipo_de_conversion
+
+# Solicitar el monto a convertir
+    setear monto_a_convertir 
+
+# Hacer la conversion con el monton y tipo indicado
+  
+  resultado =  if tipo_de_conversion = EUR:
+        tipo_cambio_eur_arg / monto_a_convertir
+                else:
+                tipo_cambio_usd_arg / monto_a_convertir
+
+# Generar resultado de la conversion a pesos
+    Print(resultado)
